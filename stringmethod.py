@@ -33,7 +33,8 @@ print(join)
 split = (join.split('_'))
 print(split)
 
-#sisah ljust dan rjust
+ljust = ("ical").rjust(10,'_')
+print(ljust)
 
 
 

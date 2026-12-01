@@ -36,6 +36,12 @@ print(split)
 ljust = ("ical").rjust(10,'_')
 print(ljust)
 
+##FORMAT STRING
+
+## contoh generic
+nama = "faisal"
+format_str = f"nama :{nama}"
+print(format_string)
 
 
 

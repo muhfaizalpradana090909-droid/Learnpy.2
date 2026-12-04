@@ -25,6 +25,7 @@ cformat = f"ribuan = {angka:,}"
 print(cformat)
 
 #bilangan decimal
-angka = 265.89090
-cformat = f"decimal ={angka:.2f}"
+angka = 265.89690
+cformat = f"decimal ={angka:8.2f}"
 print(cformat)
+

@@ -26,6 +26,17 @@ print(cformat)
 
 #bilangan decimal
 angka = 265.89690
-cformat = f"decimal ={angka:8.2f}"
+cformat = f"decimal ={angka:.2f}"
 print(cformat)
 
+cformat = f"desimal = {angka:09.3f}"
+print(cformat)
+
+#menampilkan plus minus 
+
+angka_minus = -9
+angka_plus = 1888.90
+format_minus = f"minus = {angka_minus:+}"
+format_plus = f"plus = {angka_plus:+.2f}"
+print(format_minus)
+print(format_plus)

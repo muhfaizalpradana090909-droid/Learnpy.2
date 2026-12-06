@@ -40,3 +40,25 @@ format_minus = f"minus = {angka_minus:+}"
 format_plus = f"plus = {angka_plus:+.2f}"
 print(format_minus)
 print(format_plus)
+
+#format persentase
+persentase = 0.8760
+format_persentase = f"persen = {persentase:.2%}"
+print(format_persentase)
+
+#melakukan operasi aritmtika didalam spaceholdeer
+harga = 500000
+total = 3
+format_string = (f"harga total Rp.= {harga * total:,}")
+print(format_string)
+
+#format anka lain (binary, octal, hexadecimal)
+
+angka = 255
+format_binary = f"binary = {bin(angka)}"
+format_octal = f"octal = {oct(angka)}"
+format_hexadecimal = f"hexadecimal {hex(angka)}"
+
+print(format_binary)
+print(format_octal)
+print(format_hexadecimal)
